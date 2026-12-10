@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Job Search Agent by Usaila Anjum: a Claude-powered assistant that breaks down a job posting and shows how to position real experience for it.">
+  <title>Job Search Agent — Usaila Anjum</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Usaila Anjum, home">ua<span>•</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span><b class="sr-only">Open menu</b>
+    </button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="index.html">home</a>
+      <a class="active" href="projects.html">projects</a>
+      <a href="writing.html">writing</a>
+      <a href="resume.html">resume</a>
+      <a href="badges.html">badges</a>
+      <a href="off-the-clock.html">off the clock</a>
+    </nav>
+  </header>
+
+  <main class="subpage-main">
+    <section class="page-hero case-hero wrap reveal">
+      <a class="case-back" href="projects.html"><span aria-hidden="true">←</span> All projects</a>
+      <p class="eyebrow">in the works · ai agent</p>
+      <h1>Job Search Agent<span class="project-title-dot">.</span></h1>
+      <p class="case-lede">A personal job-hunting assistant I’m building with Claude. Give it a job posting and it breaks down what the employer is really asking for, then shows how to position your real experience for it—without inventing a thing.</p>
+      <div class="case-meta">
+        <span class="pill">In progress</span>
+        <span class="pill">Python</span>
+        <span class="pill">Claude API</span>
+        <a class="text-link" href="https://github.com/usailaanjum/jobagent" target="_blank" rel="noopener noreferrer">View the code on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <figure class="wrap case-showcase reveal">
+      <div class="case-stage">
+        <div class="case-window">
+          <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span><em>reports/sample-posting.md</em></div>
+          <div class="case-report">
+            <div class="case-report-head">
+              <div><p>Entry-level · Waterloo, ON</p><h3>Junior Data Analyst, Maple Route Logistics</h3></div>
+              <span class="case-report-fit">Good fit</span>
+            </div>
+            <blockquote>Two co-op terms of SQL and Python cover the core of the role. The biggest risk is Tableau: the profile shows Power BI, which the posting also accepts.</blockquote>
+            <p class="case-report-label">How your experience matches</p>
+            <table>
+              <thead><tr><th>Fit</th><th>Requirement</th><th>Priority</th><th>Your evidence</th></tr></thead>
+              <tbody>
+                <tr><td><span class="rate rate-strong">Strong</span></td><td>SQL: joins, window functions, CTEs</td><td>must-have</td><td>Weekly KPI queries during a co-op term</td></tr>
+                <tr><td><span class="rate rate-strong">Strong</span></td><td>Python for data analysis</td><td>must-have</td><td>pandas scripts that cleaned survey data</td></tr>
+                <tr><td><span class="rate rate-partial">Partial</span></td><td>BI tool (Tableau preferred)</td><td>must-have</td><td>Power BI dashboards for a student club</td></tr>
+                <tr><td><span class="rate rate-gap">Gap</span></td><td>Familiarity with dbt or Airflow</td><td>nice-to-have</td><td>—</td></tr>
+              </tbody>
+            </table>
+            <div class="case-report-cols">
+              <div>
+                <p class="case-report-label">Keywords</p>
+                <div class="case-chips"><span class="chip-have">SQL</span><span class="chip-have">pandas</span><span class="chip-add">A/B testing</span><span class="chip-add">stakeholders</span><span class="chip-no">Airflow</span><span class="chip-no">Redshift</span></div>
+                <p class="case-chips-key">Already used · worth adding · don’t claim</p>
+              </div>
+              <div class="case-rewrite">
+                <p class="case-report-label">Rewritten bullet</p>
+                <p class="before">Wrote Python scripts to make the weekly ops report</p>
+                <p class="after">Automated the weekly operations report with Python (pandas), saving the team [N hours] a week</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption class="case-caption"><span>An excerpt of a report: every requirement rated against your experience, keywords sorted, and bullets rewritten in the employer’s vocabulary.</span><small>Illustrative · fictional posting and candidate</small></figcaption>
+    </figure>
+
+    <section class="case-section wrap section-space reveal" aria-labelledby="what-title">
+      <div class="section-heading centered">
+        <p class="section-number">01 / what it does</p>
+        <h2 id="what-title">Know your fit<br>before you <em>apply.</em></h2>
+      </div>
+      <div class="case-principles">
+        <article><h3>Every requirement, rated</h3><p>Each must-have and nice-to-have is checked against your experience—strong, partial, or a gap—with the evidence behind it.</p></article>
+        <article><h3>Keywords, sorted honestly</h3><p>The posting’s exact terms in three groups: ones you already use, ones you’ve earned but don’t mention, and ones you shouldn’t claim.</p></article>
+        <article><h3>Your strongest angle</h3><p>The selling points to lead with, a tailored resume summary, and your most relevant bullets rewritten in the employer’s vocabulary.</p></article>
+        <article><h3>A plan for the gaps</h3><p>The biggest gaps, must-haves first, with honest ways to handle each: adjacent experience, how to frame it, or a quick way to build the skill.</p></article>
+      </div>
+    </section>
+
+    <section class="case-section wrap section-space reveal" aria-labelledby="how-title">
+      <div class="section-heading centered">
+        <p class="section-number">02 / how it works</p>
+        <h2 id="how-title">Two Claude calls,<br><em>chained.</em></h2>
+      </div>
+      <p class="case-intro">One call reads the posting; the second compares it with your profile. Each answer comes back as JSON that matches a Pydantic model, so the code always knows what it’s getting.</p>
+      <ol class="case-flowchart">
+        <li><span class="flow-kicker">Input</span><strong>Job posting</strong><small>Pasted into a text file</small></li>
+        <li class="flow-call"><span class="flow-kicker">Claude call 1</span><strong>Extract requirements</strong><small>Must-haves, nice-to-haves, keywords, and hidden signals</small></li>
+        <li class="flow-data"><span class="flow-kicker">Structured output</span><strong>Requirements JSON</strong><small>Checked against a Pydantic model</small></li>
+        <li class="flow-call"><span class="flow-kicker">Claude call 2</span><strong>Compare &amp; position</strong><small>Against everything in your experience profile</small><span class="flow-chip">+ your profile</span></li>
+        <li><span class="flow-kicker">Output</span><strong>Fit report</strong><small>Markdown to read, JSON for future tools</small></li>
+      </ol>
+    </section>
+
+    <section class="case-section wrap section-space reveal" aria-labelledby="considerations-title">
+      <div class="section-heading centered">
+        <p class="section-number">03 / considerations</p>
+        <h2 id="considerations-title">Honest by <em>design.</em></h2>
+      </div>
+      <div class="case-principles case-principles-3">
+        <article><h3>Never invent experience</h3><p>The coaching instructions start with one rule: work only from your profile. When a bullet needs a number the profile doesn’t have, it leaves a placeholder like [X%] to fill in only if it’s true.</p></article>
+        <article><h3>Candid over flattering</h3><p>Every role gets a clear rating, from Strong fit to Stretch. The point is deciding where to spend your application time, not false encouragement.</p></article>
+        <article><h3>Exact wording matters</h3><p>Keywords stay in the posting’s own phrasing, because recruiters and applicant tracking systems match on literal terms.</p></article>
+        <article><h3>Your data stays yours</h3><p>Your profile and reports stay on your computer and out of the repo; they’re only sent to Claude as part of an analysis. The API key lives in a local .env file that’s never committed.</p></article>
+        <article><h3>Costs in plain sight</h3><p>Each analysis is two calls, and the script prints the tokens and estimated cost of each. One effort setting trades thoroughness for speed and price.</p></article>
+        <article><h3>Simple before agentic</h3><p>No multi-agent system yet. Each new feature is another small script that reuses the same Claude helper, profile, and saved reports—and if a chat-style assistant comes later, those scripts become its tools.</p></article>
+      </div>
+    </section>
+
+    <section class="cream-band" aria-labelledby="build-title">
+      <div class="wrap section-space reveal">
+        <div class="section-heading centered">
+          <p class="section-number">04 / under the hood</p>
+          <h2 id="build-title">How it’s <em>built.</em></h2>
+        </div>
+        <div class="case-build">
+          <article class="case-panel">
+            <h3>The stack</h3>
+            <p>A Python 3.12 command-line tool, managed with uv and built on Anthropic’s official SDK. Requests run on Claude Opus 5.5 with adaptive thinking and stream back, so long answers don’t time out.</p>
+            <p>If a safety filter wrongly flags a posting—possible with security or biotech roles—the request falls back to another Claude model instead of failing, and common API errors become plain-English messages.</p>
+            <div class="tool-pills"><span>Python 3.12</span><span>uv</span><span>Anthropic SDK</span><span>Claude Opus 5.5</span><span>Structured outputs</span><span>Pydantic</span><span>python-dotenv</span></div>
+          </article>
+          <article class="case-panel">
+            <h3>What’s next</h3>
+            <ul>
+              <li>Resume tailoring: turn a report into a tailored version of your resume</li>
+              <li>Interview prep: likely questions for the role, with STAR stories from your profile</li>
+              <li>Application tracker: jobs, status, and follow-up dates in one place</li>
+              <li>Job discovery: search the web for postings that match your profile</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-cta">
+      <div class="wrap reveal">
+        <div>
+          <p class="section-number">explore the code</p>
+          <h2>Curious how it <em>works?</em></h2>
+          <p>The code, setup guide, and a fictional sample posting to try are on GitHub.</p>
+        </div>
+        <div class="case-cta-links">
+          <a class="project-link" href="https://github.com/usailaanjum/jobagent" target="_blank" rel="noopener noreferrer">View the agent on GitHub <span aria-hidden="true">↗</span></a>
+          <a class="case-back" href="projects.html"><span aria-hidden="true">←</span> Back to all projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><p>Let’s make something useful.</p><a href="mailto:usaanj@gmail.com">Say hello ↗</a><small>© <span data-year></span> Usaila Anjum · Toronto, Canada</small></div></footer>
+</body>
+</html>
