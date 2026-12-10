@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="UtilityIQ by Usaila Anjum: an experimental, independent guide to choosing the right AI for your work, budget, and time.">
+  <title>UtilityIQ — Usaila Anjum</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Usaila Anjum, home">ua<span>•</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span><b class="sr-only">Open menu</b>
+    </button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="index.html">home</a>
+      <a class="active" href="projects.html">projects</a>
+      <a href="writing.html">writing</a>
+      <a href="resume.html">resume</a>
+      <a href="badges.html">badges</a>
+      <a href="off-the-clock.html">off the clock</a>
+    </nav>
+  </header>
+
+  <main class="subpage-main">
+    <section class="page-hero case-hero wrap reveal">
+      <a class="case-back" href="projects.html"><span aria-hidden="true">←</span> All projects</a>
+      <p class="eyebrow">experiment · ai advisor</p>
+      <h1>UtilityIQ<span class="project-title-dot">.</span></h1>
+      <p class="case-lede">An experiment in helping people choose AI with confidence. A few plain-language questions about your work, budget, and time lead to a shortlist of products, plans, or API models—with the reasons each one fits, the tradeoffs, and what it would cost. It works for people using AI day to day and for developers building with it.</p>
+      <div class="case-meta">
+        <span class="pill">Prototype</span>
+        <span class="pill">React + TypeScript</span>
+        <span class="pill">No accounts</span>
+        <a class="text-link" href="https://github.com/usailaanjum/uqiq" target="_blank" rel="noopener noreferrer">View the code on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <figure class="wrap case-showcase reveal">
+      <div class="case-stage">
+        <div class="case-window">
+          <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img src="media/projects/utilityiq/overview.webp" width="1600" height="1000" fetchpriority="high" alt="UtilityIQ overview with the headline More possibility, less guesswork, and two paths: I want to use AI, and I want to build with AI">
+        </div>
+      </div>
+      <figcaption class="case-caption"><span>Two paths, one decision: use AI directly, or build with it.</span><small>Demonstration catalog · illustrative prices and scores</small></figcaption>
+    </figure>
+
+    <section class="case-section wrap section-space" aria-labelledby="look-title">
+      <div class="section-heading centered reveal">
+        <p class="section-number">01 / a quick look</p>
+        <h2 id="look-title">Better questions,<br>clearer <em>answers.</em></h2>
+      </div>
+      <ol class="case-tour">
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">01</span>
+            <h3>Start with what matters</h3>
+            <p>A short guided questionnaire covers your work, what a good fit feels like—quality, cost, speed, or simplicity—your must-haves, and your budget. No model jargon needed.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/utilityiq/priorities.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="UtilityIQ questionnaire step asking what a good fit feels like, with options for balance, strongest output, lowest cost, fast responses, and simplest setup">
+          </div>
+        </li>
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">02</span>
+            <h3>Good fits, clear tradeoffs</h3>
+            <p>Recommendations explain why each option fits and what could change the answer. Pairing two offerings is only suggested when the benefit justifies the extra cost, and you can compare up to three side by side.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/utilityiq/results.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="UtilityIQ results page with three recommended offerings from a sample catalog, each with an example price and a compare button">
+          </div>
+        </li>
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">03</span>
+            <h3>Know what you’ll spend</h3>
+            <p>Builders enter expected requests and token volumes—or pick a preset—to estimate monthly API costs across models before writing any code.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/utilityiq/api-costs.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="UtilityIQ developer step for estimating API costs from monthly requests and input and output tokens, with quick presets">
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="cream-band" aria-labelledby="build-title">
+      <div class="wrap section-space reveal">
+        <div class="section-heading centered">
+          <p class="section-number">02 / under the hood</p>
+          <h2 id="build-title">How it’s <em>built.</em></h2>
+        </div>
+        <div class="case-build">
+          <article class="case-panel">
+            <h3>The stack</h3>
+            <p>A React 19 and TypeScript app built with Vite. A deterministic engine handles eligibility, ranking, cost estimates, and two-offering combinations, with tests covering the recommendation and cost logic.</p>
+            <p>Everything runs in the browser: no accounts, backend, or API keys. Answers stay in the session, and catalog edits are saved locally with an audit history you can export.</p>
+            <div class="tool-pills"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Lucide icons</span><span>Node test runner</span></div>
+          </article>
+          <article class="case-panel">
+            <h3>Prototype boundaries</h3>
+            <ul>
+              <li>The 24 catalog entries are demonstration data: familiar product names with illustrative prices, capabilities, and scores</li>
+              <li>No shared database, sign-in, or admin access yet</li>
+              <li>No live source monitoring, real model runs, or automatic routing</li>
+              <li><span>Before launch</span> Each of these is a deliberate boundary to address before it becomes a public advice service</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-cta">
+      <div class="wrap reveal">
+        <div>
+          <p class="section-number">explore the code</p>
+          <h2>Curious how it <em>works?</em></h2>
+          <p>The code, product requirements, and a guide to testing the prototype are on GitHub.</p>
+        </div>
+        <div class="case-cta-links">
+          <a class="project-link" href="https://github.com/usailaanjum/uqiq" target="_blank" rel="noopener noreferrer">View UtilityIQ on GitHub <span aria-hidden="true">↗</span></a>
+          <a class="case-back" href="projects.html"><span aria-hidden="true">←</span> Back to all projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><p>Let’s make something useful.</p><a href="mailto:usaanj@gmail.com">Say hello ↗</a><small>© <span data-year></span> Usaila Anjum · Toronto, Canada</small></div></footer>
+</body>
+</html>
