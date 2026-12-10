@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A walkthrough of Pocketwise, a private, local-first budgeting workspace by Usaila Anjum: import a statement, review categories, and see where the month is headed.">
+  <title>Pocketwise — Usaila Anjum</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Usaila Anjum, home">ua<span>•</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span><b class="sr-only">Open menu</b>
+    </button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="index.html">home</a>
+      <a class="active" href="projects.html">projects</a>
+      <a href="writing.html">writing</a>
+      <a href="resume.html">resume</a>
+      <a href="badges.html">badges</a>
+      <a href="off-the-clock.html">off the clock</a>
+    </nav>
+  </header>
+
+  <main class="subpage-main">
+    <section class="page-hero case-hero wrap reveal">
+      <a class="case-back" href="projects.html"><span aria-hidden="true">←</span> All projects</a>
+      <p class="eyebrow">featured build · personal finance app</p>
+      <h1>Pocketwise<span class="project-title-dot">.</span></h1>
+      <p class="case-lede">A private, local-first budgeting workspace I’m building. Import a bank or credit-card statement, check the suggested categories, and get a clear picture of where your money went this month—and where it’s headed. No bank login, and nothing leaves your browser.</p>
+      <div class="case-meta">
+        <span class="pill">In progress</span>
+        <span class="pill">Local-first</span>
+        <span class="pill">CSV &amp; PDF import</span>
+        <a class="text-link" href="https://github.com/usailaanjum/pocketwise" target="_blank" rel="noopener noreferrer">View the code on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <figure class="wrap case-showcase reveal">
+      <div class="case-stage">
+        <div class="case-window">
+          <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img src="media/projects/pocketwise/dashboard.webp" width="1600" height="1000" fetchpriority="high" alt="Pocketwise dashboard showing available to spend, spending this month, projected month-end, and projected savings rate, with savings goals, accounts, and recurring costs below">
+        </div>
+      </div>
+      <figcaption class="case-caption"><span>The dashboard: what’s left to spend, what’s gone out, where the month is heading, and a preview of goals, net worth, and recurring costs.</span><small>Fictional demo workspace · amounts in CAD</small></figcaption>
+    </figure>
+
+    <section class="case-section wrap section-space reveal" aria-labelledby="why-title">
+      <div class="section-heading centered">
+        <p class="section-number">01 / why it’s different</p>
+        <h2 id="why-title">Clarity, without<br>giving up <em>privacy.</em></h2>
+      </div>
+      <div class="case-principles">
+        <article><h3>Private by default</h3><p>Settings, transactions, and original statements stay in your browser. There’s no server-side database and no bank login, and you can export a backup or clear everything at any time.</p></article>
+        <article><h3>You approve every import</h3><p>Categories are suggestions. Anything Pocketwise isn’t sure about is flagged for you to confirm before it shows up in your reports.</p></article>
+        <article><h3>Numbers that show their work</h3><p>The forecast lists each figure it’s calculated from, so you can see exactly why it says what it says.</p></article>
+        <article><h3>Made for Canadian banks</h3><p>PDF statements from RBC, TD, Scotiabank, BMO, CIBC, National Bank, and American Express Canada are recognized from their contents, and foreign-currency details stay next to the CAD charge.</p></article>
+      </div>
+    </section>
+
+    <section class="case-section wrap section-space" aria-labelledby="tour-title">
+      <div class="section-heading centered reveal">
+        <p class="section-number">02 / a quick tour</p>
+        <h2 id="tour-title">From statement<br>to <em>plan.</em></h2>
+      </div>
+      <p class="case-intro reveal">Six stops through the app, from the first screen to the long-term view.</p>
+      <ol class="case-tour">
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">01</span>
+            <h3>Start with two numbers</h3>
+            <p>The first time you open Pocketwise, it asks for your monthly take-home income and spending limit. It splits that limit into a starting budget for each category, and you can change any of them later.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/pocketwise/first-run-setup.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pocketwise first-run setup dialog asking for monthly take-home income and a monthly spending limit">
+          </div>
+        </li>
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">02</span>
+            <h3>Import a statement</h3>
+            <p>Drop in a CSV or a searchable PDF. Pocketwise pulls out each line item, suggests a category, skips duplicates, and flags anything uncertain for you to confirm before saving.</p>
+            <ol class="case-flow"><li>Upload</li><li>Extract</li><li>Review &amp; save</li></ol>
+            <p>Scanned or unsupported files get a clear explanation instead—Pocketwise never makes up transactions.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/pocketwise/import-review.webp" width="1600" height="1476" loading="lazy" decoding="async" alt="Pocketwise import screen with a statement uploaded and its new transactions ready to review, each with a suggested category">
+          </div>
+        </li>
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">03</span>
+            <h3>Every transaction in one place</h3>
+            <p>Search by merchant or date, filter by month or category, show only what needs review, or export the view to CSV. Click any row to edit it, and foreign-currency purchases keep their original amount and exchange rate.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/pocketwise/transactions.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pocketwise transactions list with merchants, categories, and amounts, plus search and filters">
+          </div>
+        </li>
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">04</span>
+            <h3>A budget by category</h3>
+            <p>See how the month’s spending compares with your plan. Each category shows its share of spending and how much of its limit it’s used, with anything at 80% or more highlighted. Click a slice to change a limit, or add a custom category.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/pocketwise/budget.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pocketwise budget page with a spending-by-category pie chart and how much of each category’s limit has been used">
+          </div>
+        </li>
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">05</span>
+            <h3>A forecast that shows its work</h3>
+            <p>Pocketwise estimates where the month will land, and how it got there:</p>
+            <p class="case-formula"><code>projected spending = fixed costs already recorded + (flexible spending so far ÷ days elapsed) × days in month</code></p>
+            <p>It also suggests next steps, like transactions still waiting for review or how many months of essentials your cash would cover.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/pocketwise/forecast.webp" width="1600" height="1734" loading="lazy" decoding="async" alt="Pocketwise December 2026 forecast with projected spending, remaining budget, and savings, and a breakdown of how the projection was calculated">
+          </div>
+        </li>
+        <li class="case-step reveal">
+          <div class="case-step-copy">
+            <span class="case-step-number" aria-hidden="true">06</span>
+            <h3>The longer view</h3>
+            <p>Track net worth from your account and debt balances, see every recurring bill converted to a monthly amount, and follow savings goals with how much to set aside each month to reach them on time.</p>
+          </div>
+          <div class="case-window">
+            <div class="case-window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="media/projects/pocketwise/goals-and-accounts.webp" width="1600" height="1409" loading="lazy" decoding="async" alt="Pocketwise financial plan showing net worth, monthly commitments, savings goals, and account and debt balances">
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="cream-band" aria-labelledby="build-title">
+      <div class="wrap section-space reveal">
+        <div class="section-heading centered">
+          <p class="section-number">03 / under the hood</p>
+          <h2 id="build-title">How it’s <em>built.</em></h2>
+        </div>
+        <div class="case-build">
+          <article class="case-panel">
+            <h3>The stack</h3>
+            <p>A React 19 app on the Next.js App Router API, built with vinext on Vite and set up to deploy as a Cloudflare Worker. Everything you can edit is saved as one snapshot in IndexedDB, with original statements stored separately.</p>
+            <p>PDFs are read with pdf.js, which keeps each piece of text’s position on the page, so running balances and sidebar totals aren’t mistaken for transactions. Only the fields Pocketwise needs are kept—addresses and full card numbers are thrown away.</p>
+            <div class="tool-pills"><span>React 19</span><span>Next.js App Router</span><span>Vite + vinext</span><span>Tailwind CSS v4</span><span>IndexedDB</span><span>pdf.js</span><span>Cloudflare Workers</span><span>Node test runner</span></div>
+          </article>
+          <article class="case-panel">
+            <h3>What’s next</h3>
+            <ul>
+              <li>Reading scanned statements with on-device text recognition</li>
+              <li>Rules that remember a merchant’s category</li>
+              <li>Controls for recurring transactions</li>
+              <li>Matching unfamiliar CSV columns</li>
+              <li><span>Later</span> Sync across devices, multi-month forecasts, alerts, shared household budgets, and opt-in bank connections</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-cta">
+      <div class="wrap reveal">
+        <div>
+          <p class="section-number">explore the code</p>
+          <h2>Curious how it <em>works?</em></h2>
+          <p>The code, tests, and product notes for Pocketwise are on GitHub.</p>
+        </div>
+        <div class="case-cta-links">
+          <a class="project-link" href="https://github.com/usailaanjum/pocketwise" target="_blank" rel="noopener noreferrer">View Pocketwise on GitHub <span aria-hidden="true">↗</span></a>
+          <a class="case-back" href="projects.html"><span aria-hidden="true">←</span> Back to all projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><p>Let’s make something useful.</p><a href="mailto:usaanj@gmail.com">Say hello ↗</a><small>© <span data-year></span> Usaila Anjum · Toronto, Canada</small></div></footer>
+</body>
+</html>
